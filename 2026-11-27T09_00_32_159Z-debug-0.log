@@ -1,0 +1,875 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.9
+2 info using node@v22.23.5
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\.npmrc
+5 silly config load:file:C:\Users\ozawia\.npmrc
+6 silly config load:file:C:\Users\ozawia\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci"
+9 verbose logfile logs-max:10 dir:C:\Users\ozawia\AppData\Local\npm-cache\_logs\2026-11-27T09_00_32_159Z-
+10 verbose logfile C:\Users\ozawia\AppData\Local\npm-cache\_logs\2026-11-27T09_00_32_159Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 http fetch GET 200 https://registry.npmjs.org/npm 391ms
+16 silly audit bulk request {
+16 silly audit   '@esbuild/aix-ppc64': [ '0.25.12' ],
+16 silly audit   '@esbuild/android-arm': [ '0.25.12' ],
+16 silly audit   '@esbuild/android-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/android-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/darwin-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/darwin-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/freebsd-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/freebsd-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-arm': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-ia32': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-loong64': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-mips64el': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-ppc64': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-riscv64': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-s390x': [ '0.25.12' ],
+16 silly audit   '@esbuild/linux-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/netbsd-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/netbsd-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/openbsd-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/openbsd-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/openharmony-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/sunos-x64': [ '0.25.12' ],
+16 silly audit   '@esbuild/win32-arm64': [ '0.25.12' ],
+16 silly audit   '@esbuild/win32-ia32': [ '0.25.12' ],
+16 silly audit   '@esbuild/win32-x64': [ '0.25.12' ],
+16 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-android-arm64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-android-x64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-darwin-arm64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-darwin-x64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-freebsd-x64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-openbsd-x64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.68.3' ],
+16 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.68.3' ],
+16 silly audit   '@types/estree': [ '1.0.10' ],
+16 silly audit   'agent-base': [ '6.0.2', '7.1.4' ],
+16 silly audit   ajv: [ '8.20.0' ],
+16 silly audit   asynckit: [ '0.4.0' ],
+16 silly audit   axios: [ '1.20.0' ],
+16 silly audit   'base64-js': [ '1.5.1' ],
+16 silly audit   'bignumber.js': [ '9.3.1' ],
+16 silly audit   boolbase: [ '1.0.0' ],
+16 silly audit   'buffer-equal-constant-time': [ '1.0.1' ],
+16 silly audit   busboy: [ '1.6.0' ],
+16 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+16 silly audit   'call-bound': [ '1.0.4' ],
+16 silly audit   cheerio: [ '1.2.0' ],
+16 silly audit   'cheerio-select': [ '2.1.0' ],
+16 silly audit   'combined-stream': [ '1.0.8' ],
+16 silly audit   'css-select': [ '5.2.2' ],
+16 silly audit   'css-what': [ '6.2.2' ],
+16 silly audit   'data-uri-to-buffer': [ '4.0.1' ],
+16 silly audit   debug: [ '4.4.3' ],
+16 silly audit   'delayed-stream': [ '1.0.0' ],
+16 silly audit   'dom-serializer': [ '2.0.0' ],
+16 silly audit   domelementtype: [ '2.3.0' ],
+16 silly audit   domhandler: [ '5.0.3' ],
+16 silly audit   domutils: [ '3.2.2' ],
+16 silly audit   'dunder-proto': [ '1.0.1' ],
+16 silly audit   'ecdsa-sig-formatter': [ '1.0.11' ],
+16 silly audit   'encoding-sniffer': [ '0.2.1' ],
+16 silly audit   entities: [ '4.5.0', '7.0.1', '6.0.1' ],
+16 silly audit   'es-define-property': [ '1.0.1' ],
+16 silly audit   'es-errors': [ '1.3.0' ],
+16 silly audit   'es-object-atoms': [ '1.1.2' ],
+16 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+16 silly audit   esbuild: [ '0.25.12' ],
+16 silly audit   extend: [ '3.0.2' ],
+16 silly audit   'fast-deep-equal': [ '3.1.3' ],
+16 silly audit   'fast-uri': [ '3.1.9' ],
+16 silly audit   fdir: [ '6.5.0' ],
+16 silly audit   'fetch-blob': [ '3.2.0' ],
+16 silly audit   firecrawl: [ '4.54.0' ],
+16 silly audit   'follow-redirects': [ '1.16.3' ],
+16 silly audit   'form-data': [ '4.0.6' ],
+16 silly audit   'formdata-polyfill': [ '4.0.10' ],
+16 silly audit   fsevents: [ '2.3.3' ],
+16 silly audit   'function-bind': [ '1.1.2' ],
+16 silly audit   gaxios: [ '7.3.1' ],
+16 silly audit   'https-proxy-agent': [ '7.0.6', '5.0.1' ],
+16 silly audit   'gcp-metadata': [ '8.1.4' ],
+16 silly audit   'google-logging-utils': [ '1.1.3', '1.2.0' ],
+16 silly audit   'get-intrinsic': [ '1.3.0' ],
+16 silly audit   'get-proto': [ '1.0.1' ],
+16 silly audit   'google-auth-library': [ '10.5.0' ],
+16 silly audit   googleapis: [ '178.0.0' ],
+16 silly audit   'googleapis-common': [ '8.0.3' ],
+16 silly audit   gopd: [ '1.2.0' ],
+16 silly audit   gtoken: [ '8.0.0' ],
+16 silly audit   'has-symbols': [ '1.1.0' ],
+16 silly audit   'has-tostringtag': [ '1.0.2' ],
+16 silly audit   hasown: [ '2.0.4' ],
+16 silly audit   htmlparser2: [ '10.1.0' ],
+16 silly audit   'iconv-lite': [ '0.6.3' ],
+16 silly audit   'json-bigint': [ '1.0.0' ],
+16 silly audit   'json-schema-traverse': [ '1.0.0' ],
+16 silly audit   jwa: [ '2.0.1' ],
+16 silly audit   jws: [ '4.0.1' ],
+16 silly audit   'math-intrinsics': [ '1.1.0' ],
+16 silly audit   'mime-db': [ '1.52.0' ],
+16 silly audit   'mime-types': [ '2.1.35' ],
+16 silly audit   ms: [ '2.1.3' ],
+16 silly audit   nanoid: [ '3.3.20' ],
+16 silly audit   'node-domexception': [ '1.0.0' ],
+16 silly audit   'node-fetch': [ '3.3.2' ],
+16 silly audit   'nth-check': [ '2.1.1' ],
+16 silly audit   'object-inspect': [ '1.14.0' ],
+16 silly audit   parse5: [ '7.3.0' ],
+16 silly audit   'parse5-htmlparser2-tree-adapter': [ '7.1.0' ],
+16 silly audit   'parse5-parser-stream': [ '7.1.2' ],
+16 silly audit   picocolors: [ '1.1.1' ],
+16 silly audit   picomatch: [ '4.0.7' ],
+16 silly audit   postcss: [ '8.5.32' ],
+16 silly audit   'proxy-from-env': [ '2.1.0' ],
+16 silly audit   qs: [ '6.17.1' ],
+16 silly audit   'require-from-string': [ '2.0.2' ],
+16 silly audit   'robots-parser': [ '3.1.1' ],
+16 silly audit   rollup: [ '4.68.3' ],
+16 silly audit   'safe-buffer': [ '5.2.1' ],
+16 silly audit   'safer-buffer': [ '2.1.2' ],
+16 silly audit   'side-channel': [ '1.1.1' ],
+16 silly audit   'side-channel-list': [ '1.0.1' ],
+16 silly audit   'side-channel-map': [ '1.0.1' ],
+16 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+16 silly audit   'source-map-js': [ '1.2.2' ],
+16 silly audit   streamsearch: [ '1.1.0' ],
+16 silly audit   tinyglobby: [ '0.2.17' ],
+16 silly audit   undici: [ '7.30.2' ],
+16 silly audit   'url-template': [ '2.0.8' ],
+16 silly audit   vite: [ '6.4.6' ],
+16 silly audit   'web-streams-polyfill': [ '3.3.3' ],
+16 silly audit   'whatwg-encoding': [ '3.1.1' ],
+16 silly audit   'whatwg-mimetype': [ '4.0.0' ],
+16 silly audit   yaml: [ '2.9.1' ],
+16 silly audit   zod: [ '4.6.7' ],
+16 silly audit   'zod-to-json-schema': [ '3.25.2' ]
+16 silly audit }
+17 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\fsevents
+18 silly reify mark deleted [
+18 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\fsevents'
+18 silly reify ]
+19 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-win32-ia32-msvc
+20 silly reify mark deleted [
+20 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+20 silly reify ]
+21 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-win32-arm64-msvc
+22 silly reify mark deleted [
+22 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+22 silly reify ]
+23 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-openharmony-arm64
+24 silly reify mark deleted [
+24 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-openharmony-arm64'
+24 silly reify ]
+25 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-openbsd-x64
+26 silly reify mark deleted [
+26 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-openbsd-x64'
+26 silly reify ]
+27 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-x64-musl
+28 silly reify mark deleted [
+28 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-x64-musl'
+28 silly reify ]
+29 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-x64-gnu
+30 silly reify mark deleted [
+30 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+30 silly reify ]
+31 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-s390x-gnu
+32 silly reify mark deleted [
+32 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+32 silly reify ]
+33 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-riscv64-musl
+34 silly reify mark deleted [
+34 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+34 silly reify ]
+35 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-riscv64-gnu
+36 silly reify mark deleted [
+36 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+36 silly reify ]
+37 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-ppc64-musl
+38 silly reify mark deleted [
+38 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+38 silly reify ]
+39 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-ppc64-gnu
+40 silly reify mark deleted [
+40 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+40 silly reify ]
+41 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-loong64-musl
+42 silly reify mark deleted [
+42 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+42 silly reify ]
+43 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-loong64-gnu
+44 silly reify mark deleted [
+44 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+44 silly reify ]
+45 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-arm64-musl
+46 silly reify mark deleted [
+46 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+46 silly reify ]
+47 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-arm64-gnu
+48 silly reify mark deleted [
+48 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+48 silly reify ]
+49 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-arm-musleabihf
+50 silly reify mark deleted [
+50 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+50 silly reify ]
+51 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-linux-arm-gnueabihf
+52 silly reify mark deleted [
+52 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+52 silly reify ]
+53 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-freebsd-x64
+54 silly reify mark deleted [
+54 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-freebsd-x64'
+54 silly reify ]
+55 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-freebsd-arm64
+56 silly reify mark deleted [
+56 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-freebsd-arm64'
+56 silly reify ]
+57 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-darwin-x64
+58 silly reify mark deleted [
+58 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-darwin-x64'
+58 silly reify ]
+59 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-darwin-arm64
+60 silly reify mark deleted [
+60 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-darwin-arm64'
+60 silly reify ]
+61 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-android-x64
+62 silly reify mark deleted [
+62 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-android-x64'
+62 silly reify ]
+63 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-android-arm64
+64 silly reify mark deleted [
+64 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-android-arm64'
+64 silly reify ]
+65 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@rollup\rollup-android-arm-eabi
+66 silly reify mark deleted [
+66 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@rollup\\rollup-android-arm-eabi'
+66 silly reify ]
+67 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\win32-ia32
+68 silly reify mark deleted [
+68 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\win32-ia32'
+68 silly reify ]
+69 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\win32-arm64
+70 silly reify mark deleted [
+70 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\win32-arm64'
+70 silly reify ]
+71 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\sunos-x64
+72 silly reify mark deleted [
+72 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\sunos-x64'
+72 silly reify ]
+73 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\openharmony-arm64
+74 silly reify mark deleted [
+74 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\openharmony-arm64'
+74 silly reify ]
+75 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\openbsd-x64
+76 silly reify mark deleted [
+76 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\openbsd-x64'
+76 silly reify ]
+77 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\openbsd-arm64
+78 silly reify mark deleted [
+78 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\openbsd-arm64'
+78 silly reify ]
+79 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\netbsd-x64
+80 silly reify mark deleted [
+80 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\netbsd-x64'
+80 silly reify ]
+81 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\netbsd-arm64
+82 silly reify mark deleted [
+82 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\netbsd-arm64'
+82 silly reify ]
+83 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-x64
+84 silly reify mark deleted [
+84 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-x64'
+84 silly reify ]
+85 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-s390x
+86 silly reify mark deleted [
+86 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-s390x'
+86 silly reify ]
+87 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-riscv64
+88 silly reify mark deleted [
+88 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-riscv64'
+88 silly reify ]
+89 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-ppc64
+90 silly reify mark deleted [
+90 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-ppc64'
+90 silly reify ]
+91 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-mips64el
+92 silly reify mark deleted [
+92 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-mips64el'
+92 silly reify ]
+93 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-loong64
+94 silly reify mark deleted [
+94 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-loong64'
+94 silly reify ]
+95 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-ia32
+96 silly reify mark deleted [
+96 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-ia32'
+96 silly reify ]
+97 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-arm64
+98 silly reify mark deleted [
+98 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-arm64'
+98 silly reify ]
+99 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\linux-arm
+100 silly reify mark deleted [
+100 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\linux-arm'
+100 silly reify ]
+101 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\freebsd-x64
+102 silly reify mark deleted [
+102 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\freebsd-x64'
+102 silly reify ]
+103 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\freebsd-arm64
+104 silly reify mark deleted [
+104 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\freebsd-arm64'
+104 silly reify ]
+105 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\darwin-x64
+106 silly reify mark deleted [
+106 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\darwin-x64'
+106 silly reify ]
+107 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\darwin-arm64
+108 silly reify mark deleted [
+108 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\darwin-arm64'
+108 silly reify ]
+109 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\android-x64
+110 silly reify mark deleted [
+110 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\android-x64'
+110 silly reify ]
+111 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\android-arm64
+112 silly reify mark deleted [
+112 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\android-arm64'
+112 silly reify ]
+113 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\android-arm
+114 silly reify mark deleted [
+114 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\android-arm'
+114 silly reify ]
+115 verbose reify failed optional dependency C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\aix-ppc64
+116 silly reify mark deleted [
+116 silly reify   'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\aix-ppc64'
+116 silly reify ]
+117 http cache zod-to-json-schema@https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.2.tgz 0ms (cache hit)
+118 http cache web-streams-polyfill@https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-3.3.3.tgz 0ms (cache hit)
+119 http cache whatwg-encoding@https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz 0ms (cache hit)
+120 http cache vite@https://registry.npmjs.org/vite/-/vite-6.4.6.tgz 0ms (cache hit)
+121 http cache zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 0ms (cache hit)
+122 http cache undici@https://registry.npmjs.org/undici/-/undici-7.30.2.tgz 0ms (cache hit)
+123 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+124 http cache url-template@https://registry.npmjs.org/url-template/-/url-template-2.0.8.tgz 0ms (cache hit)
+125 http cache yaml@https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz 0ms (cache hit)
+126 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz 0ms (cache hit)
+127 http cache side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 0ms (cache hit)
+128 http cache whatwg-mimetype@https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz 0ms (cache hit)
+129 http cache streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 0ms (cache hit)
+130 http cache side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 0ms (cache hit)
+131 http cache side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz 0ms (cache hit)
+132 http cache side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz 0ms (cache hit)
+133 http cache safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 0ms (cache hit)
+134 http cache safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 0ms (cache hit)
+135 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.68.3.tgz 0ms (cache hit)
+136 http cache qs@https://registry.npmjs.org/qs/-/qs-6.17.1.tgz 0ms (cache hit)
+137 http cache robots-parser@https://registry.npmjs.org/robots-parser/-/robots-parser-3.1.1.tgz 0ms (cache hit)
+138 http cache require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 0ms (cache hit)
+139 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz 0ms (cache hit)
+140 http cache proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-2.1.0.tgz 0ms (cache hit)
+141 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+142 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+143 http cache object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz 0ms (cache hit)
+144 http cache parse5-htmlparser2-tree-adapter@https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz 0ms (cache hit)
+145 http cache parse5-parser-stream@https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz 0ms (cache hit)
+146 http cache parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 0ms (cache hit)
+147 http cache nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 0ms (cache hit)
+148 http cache node-fetch@https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz 0ms (cache hit)
+149 http cache node-domexception@https://registry.npmjs.org/node-domexception/-/node-domexception-1.0.0.tgz 0ms (cache hit)
+150 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz 0ms (cache hit)
+151 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+152 http cache mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+153 http cache mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+154 http cache math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+155 http cache jwa@https://registry.npmjs.org/jwa/-/jwa-2.0.1.tgz 0ms (cache hit)
+156 http cache jws@https://registry.npmjs.org/jws/-/jws-4.0.1.tgz 0ms (cache hit)
+157 http cache json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 0ms (cache hit)
+158 http cache json-bigint@https://registry.npmjs.org/json-bigint/-/json-bigint-1.0.0.tgz 0ms (cache hit)
+159 http cache https-proxy-agent@https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-5.0.1.tgz 0ms (cache hit)
+160 http cache iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 0ms (cache hit)
+161 http cache hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 0ms (cache hit)
+162 http cache htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 0ms (cache hit)
+163 http cache has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 0ms (cache hit)
+164 http cache gtoken@https://registry.npmjs.org/gtoken/-/gtoken-8.0.0.tgz 0ms (cache hit)
+165 http cache has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+166 http cache googleapis-common@https://registry.npmjs.org/googleapis-common/-/googleapis-common-8.0.3.tgz 0ms (cache hit)
+167 http cache googleapis@https://registry.npmjs.org/googleapis/-/googleapis-178.0.0.tgz 0ms (cache hit)
+168 http cache google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.2.0.tgz 0ms (cache hit)
+169 http cache google-auth-library@https://registry.npmjs.org/google-auth-library/-/google-auth-library-10.5.0.tgz 0ms (cache hit)
+170 http cache gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+171 http cache get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+172 http cache get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+173 http cache gcp-metadata@https://registry.npmjs.org/gcp-metadata/-/gcp-metadata-8.1.4.tgz 0ms (cache hit)
+174 http cache formdata-polyfill@https://registry.npmjs.org/formdata-polyfill/-/formdata-polyfill-4.0.10.tgz 0ms (cache hit)
+175 http cache gaxios@https://registry.npmjs.org/gaxios/-/gaxios-7.3.1.tgz 0ms (cache hit)
+176 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+177 http cache follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.16.3.tgz 0ms (cache hit)
+178 http cache function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+179 http cache firecrawl@https://registry.npmjs.org/firecrawl/-/firecrawl-4.54.0.tgz 0ms (cache hit)
+180 http cache fetch-blob@https://registry.npmjs.org/fetch-blob/-/fetch-blob-3.2.0.tgz 0ms (cache hit)
+181 http cache form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.6.tgz 0ms (cache hit)
+182 http cache extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 0ms (cache hit)
+183 http cache fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz 0ms (cache hit)
+184 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz 0ms (cache hit)
+185 http cache fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 0ms (cache hit)
+186 http cache es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+187 http cache encoding-sniffer@https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz 0ms (cache hit)
+188 http cache es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz 0ms (cache hit)
+189 http cache es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 0ms (cache hit)
+190 http cache dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+191 http cache domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 0ms (cache hit)
+192 http cache ecdsa-sig-formatter@https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz 0ms (cache hit)
+193 http cache es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+194 http cache entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 0ms (cache hit)
+195 http cache delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 0ms (cache hit)
+196 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+197 http cache domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 0ms (cache hit)
+198 http cache css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 0ms (cache hit)
+199 http cache data-uri-to-buffer@https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-4.0.1.tgz 0ms (cache hit)
+200 http cache css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 0ms (cache hit)
+201 http cache dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 0ms (cache hit)
+202 http cache combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 0ms (cache hit)
+203 http cache domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 0ms (cache hit)
+204 http cache call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+205 http cache cheerio-select@https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz 0ms (cache hit)
+206 http cache busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 0ms (cache hit)
+207 http cache call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+208 http cache cheerio@https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz 0ms (cache hit)
+209 http cache base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 0ms (cache hit)
+210 http cache ajv@https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz 0ms (cache hit)
+211 http cache buffer-equal-constant-time@https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz 0ms (cache hit)
+212 http cache asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 0ms (cache hit)
+213 http cache agent-base@https://registry.npmjs.org/agent-base/-/agent-base-6.0.2.tgz 0ms (cache hit)
+214 http cache boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 0ms (cache hit)
+215 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.68.3.tgz 0ms (cache hit)
+216 http cache axios@https://registry.npmjs.org/axios/-/axios-1.20.0.tgz 0ms (cache hit)
+217 http cache @rollup/rollup-win32-x64-gnu@https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.68.3.tgz 1ms (cache hit)
+218 http cache entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 0ms (cache hit)
+219 http cache bignumber.js@https://registry.npmjs.org/bignumber.js/-/bignumber.js-9.3.1.tgz 0ms (cache hit)
+220 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz 0ms (cache hit)
+221 http cache @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz 0ms (cache hit)
+222 http cache entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 0ms (cache hit)
+223 silly tarball no local data for zod-to-json-schema@https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.2.tgz. Extracting by manifest.
+224 silly tarball no local data for web-streams-polyfill@https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-3.3.3.tgz. Extracting by manifest.
+225 silly tarball no local data for whatwg-encoding@https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz. Extracting by manifest.
+226 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-6.4.6.tgz. Extracting by manifest.
+227 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-4.6.7.tgz. Extracting by manifest.
+228 http cache https-proxy-agent@https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz 0ms (cache hit)
+229 http cache google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz 0ms (cache hit)
+230 silly tarball no local data for undici@https://registry.npmjs.org/undici/-/undici-7.30.2.tgz. Extracting by manifest.
+231 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz. Extracting by manifest.
+232 silly tarball no local data for url-template@https://registry.npmjs.org/url-template/-/url-template-2.0.8.tgz. Extracting by manifest.
+233 silly tarball no local data for yaml@https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz. Extracting by manifest.
+234 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz. Extracting by manifest.
+235 silly tarball no local data for side-channel-weakmap@https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz. Extracting by manifest.
+236 silly tarball no local data for whatwg-mimetype@https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz. Extracting by manifest.
+237 silly tarball no local data for streamsearch@https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz. Extracting by manifest.
+238 silly tarball no local data for side-channel-map@https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz. Extracting by manifest.
+239 silly tarball no local data for side-channel-list@https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz. Extracting by manifest.
+240 silly tarball no local data for side-channel@https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz. Extracting by manifest.
+241 silly tarball no local data for safe-buffer@https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz. Extracting by manifest.
+242 silly tarball no local data for safer-buffer@https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz. Extracting by manifest.
+243 silly tarball no local data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.68.3.tgz. Extracting by manifest.
+244 silly tarball no local data for qs@https://registry.npmjs.org/qs/-/qs-6.17.1.tgz. Extracting by manifest.
+245 silly tarball no local data for robots-parser@https://registry.npmjs.org/robots-parser/-/robots-parser-3.1.1.tgz. Extracting by manifest.
+246 silly tarball no local data for require-from-string@https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz. Extracting by manifest.
+247 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz. Extracting by manifest.
+248 silly tarball no local data for proxy-from-env@https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-2.1.0.tgz. Extracting by manifest.
+249 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz. Extracting by manifest.
+250 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+251 silly tarball no local data for object-inspect@https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz. Extracting by manifest.
+252 http cache google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz 0ms (cache hit)
+253 silly tarball no local data for parse5-htmlparser2-tree-adapter@https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz. Extracting by manifest.
+254 silly tarball no local data for parse5-parser-stream@https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz. Extracting by manifest.
+255 silly tarball no local data for parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz. Extracting by manifest.
+256 silly tarball no local data for nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz. Extracting by manifest.
+257 silly tarball no local data for node-fetch@https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz. Extracting by manifest.
+258 silly tarball no local data for node-domexception@https://registry.npmjs.org/node-domexception/-/node-domexception-1.0.0.tgz. Extracting by manifest.
+259 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz. Extracting by manifest.
+260 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+261 silly tarball no local data for mime-types@https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz. Extracting by manifest.
+262 silly tarball no local data for mime-db@https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz. Extracting by manifest.
+263 silly tarball no local data for math-intrinsics@https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz. Extracting by manifest.
+264 silly tarball no local data for jwa@https://registry.npmjs.org/jwa/-/jwa-2.0.1.tgz. Extracting by manifest.
+265 silly tarball no local data for jws@https://registry.npmjs.org/jws/-/jws-4.0.1.tgz. Extracting by manifest.
+266 silly tarball no local data for json-schema-traverse@https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz. Extracting by manifest.
+267 silly tarball no local data for json-bigint@https://registry.npmjs.org/json-bigint/-/json-bigint-1.0.0.tgz. Extracting by manifest.
+268 silly tarball no local data for https-proxy-agent@https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-5.0.1.tgz. Extracting by manifest.
+269 silly tarball no local data for iconv-lite@https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz. Extracting by manifest.
+270 silly tarball no local data for hasown@https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz. Extracting by manifest.
+271 silly tarball no local data for htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz. Extracting by manifest.
+272 silly tarball no local data for has-tostringtag@https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz. Extracting by manifest.
+273 silly tarball no local data for gtoken@https://registry.npmjs.org/gtoken/-/gtoken-8.0.0.tgz. Extracting by manifest.
+274 silly tarball no local data for has-symbols@https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz. Extracting by manifest.
+275 silly tarball no local data for googleapis-common@https://registry.npmjs.org/googleapis-common/-/googleapis-common-8.0.3.tgz. Extracting by manifest.
+276 silly tarball no local data for googleapis@https://registry.npmjs.org/googleapis/-/googleapis-178.0.0.tgz. Extracting by manifest.
+277 silly tarball no local data for google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.2.0.tgz. Extracting by manifest.
+278 silly tarball no local data for google-auth-library@https://registry.npmjs.org/google-auth-library/-/google-auth-library-10.5.0.tgz. Extracting by manifest.
+279 silly tarball no local data for gopd@https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz. Extracting by manifest.
+280 silly tarball no local data for get-proto@https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz. Extracting by manifest.
+281 silly tarball no local data for get-intrinsic@https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz. Extracting by manifest.
+282 silly tarball no local data for gcp-metadata@https://registry.npmjs.org/gcp-metadata/-/gcp-metadata-8.1.4.tgz. Extracting by manifest.
+283 silly tarball no local data for formdata-polyfill@https://registry.npmjs.org/formdata-polyfill/-/formdata-polyfill-4.0.10.tgz. Extracting by manifest.
+284 silly tarball no local data for gaxios@https://registry.npmjs.org/gaxios/-/gaxios-7.3.1.tgz. Extracting by manifest.
+285 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+286 silly tarball no local data for follow-redirects@https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.16.3.tgz. Extracting by manifest.
+287 silly tarball no local data for function-bind@https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz. Extracting by manifest.
+288 silly tarball no local data for firecrawl@https://registry.npmjs.org/firecrawl/-/firecrawl-4.54.0.tgz. Extracting by manifest.
+289 silly tarball no local data for fetch-blob@https://registry.npmjs.org/fetch-blob/-/fetch-blob-3.2.0.tgz. Extracting by manifest.
+290 silly tarball no local data for form-data@https://registry.npmjs.org/form-data/-/form-data-4.0.6.tgz. Extracting by manifest.
+291 silly tarball no local data for extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz. Extracting by manifest.
+292 silly tarball no local data for fast-uri@https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz. Extracting by manifest.
+293 silly tarball no local data for esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz. Extracting by manifest.
+294 silly tarball no local data for fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz. Extracting by manifest.
+295 silly tarball no local data for es-errors@https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz. Extracting by manifest.
+296 silly tarball no local data for encoding-sniffer@https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz. Extracting by manifest.
+297 silly tarball no local data for es-object-atoms@https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz. Extracting by manifest.
+298 silly tarball no local data for es-set-tostringtag@https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz. Extracting by manifest.
+299 silly tarball no local data for dunder-proto@https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz. Extracting by manifest.
+300 silly tarball no local data for domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz. Extracting by manifest.
+301 http cache agent-base@https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz 0ms (cache hit)
+302 silly tarball no local data for ecdsa-sig-formatter@https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz. Extracting by manifest.
+303 silly tarball no local data for es-define-property@https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz. Extracting by manifest.
+304 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz. Extracting by manifest.
+305 silly tarball no local data for delayed-stream@https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz. Extracting by manifest.
+306 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+307 silly tarball no local data for domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz. Extracting by manifest.
+308 silly tarball no local data for css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz. Extracting by manifest.
+309 silly tarball no local data for data-uri-to-buffer@https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-4.0.1.tgz. Extracting by manifest.
+310 silly tarball no local data for css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz. Extracting by manifest.
+311 silly tarball no local data for dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz. Extracting by manifest.
+312 silly tarball no local data for combined-stream@https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz. Extracting by manifest.
+313 silly tarball no local data for domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz. Extracting by manifest.
+314 silly tarball no local data for call-bound@https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz. Extracting by manifest.
+315 silly tarball no local data for cheerio-select@https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz. Extracting by manifest.
+316 silly tarball no local data for busboy@https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz. Extracting by manifest.
+317 silly tarball no local data for call-bind-apply-helpers@https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz. Extracting by manifest.
+318 silly tarball no local data for cheerio@https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz. Extracting by manifest.
+319 silly tarball no local data for base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+320 silly tarball no local data for ajv@https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz. Extracting by manifest.
+321 silly tarball no local data for buffer-equal-constant-time@https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz. Extracting by manifest.
+322 silly tarball no local data for asynckit@https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz. Extracting by manifest.
+323 silly tarball no local data for agent-base@https://registry.npmjs.org/agent-base/-/agent-base-6.0.2.tgz. Extracting by manifest.
+324 silly tarball no local data for boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz. Extracting by manifest.
+325 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.68.3.tgz. Extracting by manifest.
+326 silly tarball no local data for axios@https://registry.npmjs.org/axios/-/axios-1.20.0.tgz. Extracting by manifest.
+327 silly tarball no local data for @rollup/rollup-win32-x64-gnu@https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.68.3.tgz. Extracting by manifest.
+328 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz. Extracting by manifest.
+329 silly tarball no local data for bignumber.js@https://registry.npmjs.org/bignumber.js/-/bignumber.js-9.3.1.tgz. Extracting by manifest.
+330 silly tarball no local data for @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz. Extracting by manifest.
+331 silly tarball no local data for @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz. Extracting by manifest.
+332 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz. Extracting by manifest.
+333 silly tarball no local data for https-proxy-agent@https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz. Extracting by manifest.
+334 silly tarball no local data for google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz. Extracting by manifest.
+335 silly tarball no local data for google-logging-utils@https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz. Extracting by manifest.
+336 silly tarball no local data for agent-base@https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz. Extracting by manifest.
+337 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 220ms
+338 silly audit report {}
+339 http fetch GET 200 https://registry.npmjs.org/side-channel-list/-/side-channel-list-1.0.1.tgz 179ms (cache miss)
+340 http fetch GET 200 https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz 494ms (cache miss)
+341 http fetch GET 200 https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz 582ms (cache miss)
+342 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 633ms (cache miss)
+343 http fetch GET 200 https://registry.npmjs.org/whatwg-encoding/-/whatwg-encoding-3.1.1.tgz 840ms (cache miss)
+344 warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+345 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 993ms (cache miss)
+346 http fetch GET 200 https://registry.npmjs.org/mime-types/-/mime-types-2.1.35.tgz 1064ms (cache miss)
+347 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz 1130ms (cache miss)
+348 http fetch GET 200 https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz 1150ms (cache miss)
+349 http fetch GET 200 https://registry.npmjs.org/jwa/-/jwa-2.0.1.tgz 1152ms (cache miss)
+350 http fetch GET 200 https://registry.npmjs.org/gopd/-/gopd-1.2.0.tgz 1226ms (cache miss)
+351 http fetch GET 200 https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-2.1.0.tgz 1281ms (cache miss)
+352 http fetch GET 200 https://registry.npmjs.org/get-proto/-/get-proto-1.0.1.tgz 1288ms (cache miss)
+353 http fetch GET 200 https://registry.npmjs.org/streamsearch/-/streamsearch-1.1.0.tgz 1378ms (cache miss)
+354 http fetch GET 200 https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 1386ms (cache miss)
+355 http fetch GET 200 https://registry.npmjs.org/safer-buffer/-/safer-buffer-2.1.2.tgz 1416ms (cache miss)
+356 http fetch GET 200 https://registry.npmjs.org/es-set-tostringtag/-/es-set-tostringtag-2.1.0.tgz 1440ms (cache miss)
+357 http fetch GET 200 https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-4.0.1.tgz 1454ms (cache miss)
+358 http fetch GET 200 https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz 1465ms (cache miss)
+359 http fetch GET 200 https://registry.npmjs.org/es-define-property/-/es-define-property-1.0.1.tgz 1467ms (cache miss)
+360 http fetch GET 200 https://registry.npmjs.org/side-channel/-/side-channel-1.1.1.tgz 1509ms (cache miss)
+361 http fetch GET 200 https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 1518ms (cache miss)
+362 http fetch GET 200 https://registry.npmjs.org/buffer-equal-constant-time/-/buffer-equal-constant-time-1.0.1.tgz 1526ms (cache miss)
+363 http fetch GET 200 https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 1540ms (cache miss)
+364 http fetch GET 200 https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz 1559ms (cache miss)
+365 http fetch GET 200 https://registry.npmjs.org/side-channel-map/-/side-channel-map-1.0.1.tgz 1602ms (cache miss)
+366 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz 1560ms (cache miss)
+367 http fetch GET 200 https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-4.0.0.tgz 1614ms (cache miss)
+368 http fetch GET 200 https://registry.npmjs.org/follow-redirects/-/follow-redirects-1.16.3.tgz 1601ms (cache miss)
+369 http fetch GET 200 https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 1589ms (cache miss)
+370 http fetch GET 200 https://registry.npmjs.org/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 1637ms (cache miss)
+371 http fetch GET 200 https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz 1647ms (cache miss)
+372 http fetch GET 200 https://registry.npmjs.org/parse5-htmlparser2-tree-adapter/-/parse5-htmlparser2-tree-adapter-7.1.0.tgz 1706ms (cache miss)
+373 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 1696ms (cache miss)
+374 http fetch GET 200 https://registry.npmjs.org/formdata-polyfill/-/formdata-polyfill-4.0.10.tgz 1729ms (cache miss)
+375 http fetch GET 200 https://registry.npmjs.org/parse5-parser-stream/-/parse5-parser-stream-7.1.2.tgz 1764ms (cache miss)
+376 http fetch GET 200 https://registry.npmjs.org/mime-db/-/mime-db-1.52.0.tgz 1784ms (cache miss)
+377 http fetch GET 200 https://registry.npmjs.org/robots-parser/-/robots-parser-3.1.1.tgz 1844ms (cache miss)
+378 http fetch GET 200 https://registry.npmjs.org/json-bigint/-/json-bigint-1.0.0.tgz 1869ms (cache miss)
+379 http fetch GET 200 https://registry.npmjs.org/ecdsa-sig-formatter/-/ecdsa-sig-formatter-1.0.11.tgz 1859ms (cache miss)
+380 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 1909ms (cache miss)
+381 http fetch GET 200 https://registry.npmjs.org/fetch-blob/-/fetch-blob-3.2.0.tgz 1953ms (cache miss)
+382 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 1957ms (cache miss)
+383 http fetch GET 200 https://registry.npmjs.org/form-data/-/form-data-4.0.6.tgz 1972ms (cache miss)
+384 http fetch GET 200 https://registry.npmjs.org/object-inspect/-/object-inspect-1.14.0.tgz 2082ms (cache miss)
+385 http fetch GET 200 https://registry.npmjs.org/gtoken/-/gtoken-8.0.0.tgz 2087ms (cache miss)
+386 http fetch GET 200 https://registry.npmjs.org/esbuild/-/esbuild-0.25.12.tgz 2110ms (cache miss)
+387 http fetch GET 200 https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.0.tgz 2161ms (cache miss)
+388 http fetch GET 200 https://registry.npmjs.org/jws/-/jws-4.0.1.tgz 2198ms (cache miss)
+389 http fetch GET 200 https://registry.npmjs.org/call-bound/-/call-bound-1.0.4.tgz 2191ms (cache miss)
+390 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 2216ms (cache miss)
+391 http fetch GET 200 https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz 2237ms (cache miss)
+392 http fetch GET 200 https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz 2239ms (cache miss)
+393 http fetch GET 200 https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-5.0.1.tgz 2321ms (cache miss)
+394 http fetch GET 200 https://registry.npmjs.org/gcp-metadata/-/gcp-metadata-8.1.4.tgz 2324ms (cache miss)
+395 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz 2350ms (cache miss)
+396 http fetch GET 200 https://registry.npmjs.org/url-template/-/url-template-2.0.8.tgz 2437ms (cache miss)
+397 http fetch GET 200 https://registry.npmjs.org/es-object-atoms/-/es-object-atoms-1.1.2.tgz 2454ms (cache miss)
+398 http fetch GET 200 https://registry.npmjs.org/dunder-proto/-/dunder-proto-1.0.1.tgz 2461ms (cache miss)
+399 http fetch GET 200 https://registry.npmjs.org/has-symbols/-/has-symbols-1.1.0.tgz 2522ms (cache miss)
+400 http fetch GET 200 https://registry.npmjs.org/has-tostringtag/-/has-tostringtag-1.0.2.tgz 2523ms (cache miss)
+401 http fetch GET 200 https://registry.npmjs.org/agent-base/-/agent-base-6.0.2.tgz 2509ms (cache miss)
+402 http fetch GET 200 https://registry.npmjs.org/bignumber.js/-/bignumber.js-9.3.1.tgz 2508ms (cache miss)
+403 http fetch GET 200 https://registry.npmjs.org/agent-base/-/agent-base-7.1.4.tgz 2521ms (cache miss)
+404 http fetch GET 200 https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz 2755ms (cache miss)
+405 http fetch GET 200 https://registry.npmjs.org/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 2751ms (cache miss)
+406 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz 2857ms (cache miss)
+407 http fetch GET 200 https://registry.npmjs.org/node-fetch/-/node-fetch-3.3.2.tgz 2928ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz 2904ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 2929ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz 2951ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.1.3.tgz 2992ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz 3048ms (cache miss)
+413 http fetch GET 200 https://registry.npmjs.org/google-logging-utils/-/google-logging-utils-1.2.0.tgz 3102ms (cache miss)
+414 http fetch GET 200 https://registry.npmjs.org/qs/-/qs-6.17.1.tgz 3147ms (cache miss)
+415 http fetch GET 200 https://registry.npmjs.org/busboy/-/busboy-1.6.0.tgz 3170ms (cache miss)
+416 http fetch GET 200 https://registry.npmjs.org/math-intrinsics/-/math-intrinsics-1.1.0.tgz 3332ms (cache miss)
+417 http fetch GET 200 https://registry.npmjs.org/encoding-sniffer/-/encoding-sniffer-0.2.1.tgz 3413ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 3434ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.68.3.tgz 3547ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/googleapis-common/-/googleapis-common-8.0.3.tgz 3607ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/cheerio-select/-/cheerio-select-2.1.0.tgz 3593ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 3675ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.68.3.tgz 3717ms (cache miss)
+424 http fetch GET 200 https://registry.npmjs.org/node-domexception/-/node-domexception-1.0.0.tgz 3830ms (cache miss)
+425 http fetch GET 200 https://registry.npmjs.org/iconv-lite/-/iconv-lite-0.6.3.tgz 3831ms (cache miss)
+426 warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+427 http fetch GET 200 https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz 4189ms (cache miss)
+428 http fetch GET 200 https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 4308ms (cache miss)
+429 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz 4353ms (cache miss)
+430 http fetch GET 200 https://registry.npmjs.org/rollup/-/rollup-4.68.3.tgz 4697ms (cache miss)
+431 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-6.4.6.tgz 4762ms (cache miss)
+432 http fetch GET 200 https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 4943ms (cache miss)
+433 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 5176ms (cache miss)
+434 http fetch GET 200 https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 5275ms (cache miss)
+435 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 5702ms (cache miss)
+436 http fetch GET 200 https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz 5831ms (cache miss)
+437 http fetch GET 200 https://registry.npmjs.org/google-auth-library/-/google-auth-library-10.5.0.tgz 5913ms (cache miss)
+438 http fetch GET 200 https://registry.npmjs.org/gaxios/-/gaxios-7.3.1.tgz 5930ms (cache miss)
+439 http fetch GET 200 https://registry.npmjs.org/axios/-/axios-1.20.0.tgz 6042ms (cache miss)
+440 http fetch GET 200 https://registry.npmjs.org/web-streams-polyfill/-/web-streams-polyfill-3.3.3.tgz 6162ms (cache miss)
+441 http fetch GET 200 https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 6262ms (cache miss)
+442 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 6293ms (cache miss)
+443 http fetch GET 200 https://registry.npmjs.org/firecrawl/-/firecrawl-4.54.0.tgz 6513ms (cache miss)
+444 http fetch GET 200 https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.2.tgz 6636ms (cache miss)
+445 http fetch GET 200 https://registry.npmjs.org/undici/-/undici-7.30.2.tgz 7536ms (cache miss)
+446 http fetch GET 200 https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz 7713ms (cache miss)
+447 http fetch GET 200 https://registry.npmjs.org/cheerio/-/cheerio-1.2.0.tgz 7688ms (cache miss)
+448 http fetch GET 200 https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz 9578ms (cache miss)
+449 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-4.6.7.tgz 12280ms (cache miss)
+450 http fetch GET 200 https://registry.npmjs.org/googleapis/-/googleapis-178.0.0.tgz 28093ms (cache miss)
+451 info run esbuild@0.25.12 postinstall node_modules/esbuild node install.js
+452 info run esbuild@0.25.12 postinstall { code: 1, signal: null }
+453 warn cleanup Failed to remove some directories [
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules',
+453 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\parse5\dist\tree-adapters'] {
+453 warn cleanup       errno: -4048,
+453 warn cleanup       code: 'EPERM',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\parse5\\dist\\tree-adapters'
+453 warn cleanup     }
+453 warn cleanup   ],
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\fast-uri',
+453 warn cleanup     [Error: EBUSY: resource busy or locked, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\fast-uri'] {
+453 warn cleanup       errno: -4082,
+453 warn cleanup       code: 'EBUSY',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\fast-uri'
+453 warn cleanup     }
+453 warn cleanup   ],
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\google-auth-library',
+453 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\google-auth-library\build\src'] {
+453 warn cleanup       errno: -4048,
+453 warn cleanup       code: 'EPERM',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\google-auth-library\\build\\src'
+453 warn cleanup     }
+453 warn cleanup   ],
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\yaml',
+453 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\yaml\browser'] {
+453 warn cleanup       errno: -4048,
+453 warn cleanup       code: 'EPERM',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\yaml\\browser'
+453 warn cleanup     }
+453 warn cleanup   ],
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\gcp-metadata',
+453 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\gcp-metadata'] {
+453 warn cleanup       errno: -4048,
+453 warn cleanup       code: 'EPERM',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\gcp-metadata'
+453 warn cleanup     }
+453 warn cleanup   ],
+453 warn cleanup   [
+453 warn cleanup     '\\\\?\\C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\zod',
+453 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\zod\src\v4\core'] {
+453 warn cleanup       errno: -4048,
+453 warn cleanup       code: 'EPERM',
+453 warn cleanup       syscall: 'rmdir',
+453 warn cleanup       path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\zod\\src\\v4\\core'
+453 warn cleanup     }
+453 warn cleanup   ]
+453 warn cleanup ]
+454 verbose stack Error: command failed
+454 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+454 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+454 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+454 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+454 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+454 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:330:17
+454 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+454 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9
+454 verbose stack     at new Promise (<anonymous>)
+454 verbose stack     at callLimit (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:35:69)
+455 verbose pkgid esbuild@0.25.12
+456 error code 1
+457 error path C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\esbuild
+458 error command failed
+459 error command C:\Windows\system32\cmd.exe /d /s /c node install.js
+460 error node:internal/errors:983
+460 error   const err = new Error(message);
+460 error               ^
+460 error
+460 error Error: Command failed: C:\Program Files\nodejs\node.exe C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\esbuild\bin\esbuild --version
+460 error node:child_process:955
+460 error     throw err;
+460 error     ^
+460 error 
+460 error <ref *1> Error: spawnSync C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\@esbuild\win32-x64\esbuild.exe UNKNOWN
+460 error     at Object.spawnSync (node:internal/child_process:1120:20)
+460 error     at spawnSync (node:child_process:902:24)
+460 error     at Object.execFileSync (node:child_process:945:15)
+460 error     at Object.<anonymous> (C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\esbuild\bin\esbuild:222:28)
+460 error     at Module._compile (node:internal/modules/cjs/loader:1781:14)
+460 error     at Object..js (node:internal/modules/cjs/loader:1913:10)
+460 error     at Module.load (node:internal/modules/cjs/loader:1505:32)
+460 error     at Function._load (node:internal/modules/cjs/loader:1309:12)
+460 error     at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+460 error     at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5) {
+460 error   errno: -4094,
+460 error   code: 'UNKNOWN',
+460 error   syscall: 'spawnSync C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\win32-x64\\esbuild.exe',
+460 error   path: 'C:\\Users\\ozawia\\OneDrive - CloudServer\\Desktop\\AInitiatives\\test-competitor-intelligence\\node_modules\\@esbuild\\win32-x64\\esbuild.exe',
+460 error   spawnargs: [ '--version' ],
+460 error   error: [Circular *1],
+460 error   status: null,
+460 error   signal: null,
+460 error   output: null,
+460 error   pid: 0,
+460 error   stdout: undefined,
+460 error   stderr: undefined
+460 error }
+460 error 
+460 error Node.js v22.23.5
+460 error
+460 error     at genericNodeError (node:internal/errors:983:15)
+460 error     at wrappedFn (node:internal/errors:537:14)
+460 error     at checkExecSyncError (node:child_process:916:11)
+460 error     at Object.execFileSync (node:child_process:952:15)
+460 error     at validateBinaryVersion (C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\esbuild\install.js:102:28)
+460 error     at C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence\node_modules\esbuild\install.js:285:5 {
+460 error   status: 1,
+460 error   signal: null,
+460 error   output: [
+460 error     null,
+460 error     Buffer(0) [Uint8Array] [],
+460 error     Buffer(1500) [Uint8Array] [
+460 error       110, 111, 100, 101,  58,  99, 104, 105, 108, 100,  95, 112,
+460 error       114, 111,  99, 101, 115, 115,  58,  57,  53,  53,  13,  10,
+460 error        32,  32,  32,  32, 116, 104, 114, 111, 119,  32, 101, 114,
+460 error       114,  59,  13,  10,  32,  32,  32,  32,  94,  13,  10,  13,
+460 error        10,  60, 114, 101, 102,  32,  42,  49,  62,  32,  69, 114,
+460 error       114, 111, 114,  58,  32, 115, 112,  97, 119, 110,  83, 121,
+460 error       110,  99,  32,  67,  58,  92,  85, 115, 101, 114, 115,  92,
+460 error       111, 122,  97, 119, 105,  97,  92,  79, 110, 101,  68, 114,
+460 error       105, 118, 101,  32,
+460 error       ... 1400 more items
+460 error     ]
+460 error   ],
+460 error   pid: 33192,
+460 error   stdout: Buffer(0) [Uint8Array] [],
+460 error   stderr: Buffer(1500) [Uint8Array] [
+460 error     110, 111, 100, 101,  58,  99, 104, 105, 108, 100,  95, 112,
+460 error     114, 111,  99, 101, 115, 115,  58,  57,  53,  53,  13,  10,
+460 error      32,  32,  32,  32, 116, 104, 114, 111, 119,  32, 101, 114,
+460 error     114,  59,  13,  10,  32,  32,  32,  32,  94,  13,  10,  13,
+460 error      10,  60, 114, 101, 102,  32,  42,  49,  62,  32,  69, 114,
+460 error     114, 111, 114,  58,  32, 115, 112,  97, 119, 110,  83, 121,
+460 error     110,  99,  32,  67,  58,  92,  85, 115, 101, 114, 115,  92,
+460 error     111, 122,  97, 119, 105,  97,  92,  79, 110, 101,  68, 114,
+460 error     105, 118, 101,  32,
+460 error     ... 1400 more items
+460 error   ]
+460 error }
+460 error
+460 error Node.js v22.23.5
+461 silly unfinished npm timer reify 1795770033145
+462 silly unfinished npm timer reify:build 1795770061674
+463 silly unfinished npm timer build 1795770061674
+464 silly unfinished npm timer build:deps 1795770061674
+465 silly unfinished npm timer build:run:postinstall 1795770061741
+466 silly unfinished npm timer build:run:postinstall:node_modules/esbuild 1795770061742
+467 verbose cwd C:\Users\ozawia\OneDrive - CloudServer\Desktop\AInitiatives\test-competitor-intelligence
+468 verbose os Windows_NT 10.0.26300
+469 verbose node v22.23.5
+470 verbose npm  v10.9.9
+471 notice
+471 notice New [31mmajor[39m version of npm available! [31m10.9.9[39m -> [34m12.2.3[39m
+471 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v12.2.3[39m
+471 notice To update run: [4mnpm install -g npm@12.2.3[24m
+471 notice  { force: true, [Symbol(proc-log.meta)]: true }
+472 verbose exit 1
+473 verbose code 1
+474 error A complete log of this run can be found in: C:\Users\ozawia\AppData\Local\npm-cache\_logs\2026-11-27T09_00_32_159Z-debug-0.log
