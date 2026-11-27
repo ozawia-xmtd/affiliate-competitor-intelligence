@@ -1,0 +1,57 @@
+{
+  "env_file_found": true,
+  "env_text_has_nul": false
+}
+{
+  "node": "v22.23.5",
+  "env_file_key_present": true,
+  "inherited_key_present": false,
+  "inherited_key_overrides_different_file_value": false,
+  "effective_key_present": true
+}
+{
+  "stage": "APP_SDK_BALANCE",
+  "ok": false,
+  "http_status": null,
+  "network_codes": [
+    "SELF_SIGNED_CERT_IN_CHAIN"
+  ],
+  "error_kind": "RequestError"
+}
+{
+  "stage": "DIRECT_BALANCE",
+  "ok": false,
+  "http_status": null,
+  "network_codes": [
+    "SELF_SIGNED_CERT_IN_CHAIN"
+  ],
+  "error_kind": "TypeError"
+{
+  "env_file_found": true,
+  "env_text_has_nul": false
+}
+{
+  "node": "v22.23.5",
+  "env_file_key_present": true,
+  "inherited_key_present": false,
+  "inherited_key_overrides_different_file_value": false,
+  "effective_key_present": true
+}
+{
+  "stage": "APP_SDK_BALANCE",
+  "ok": false,
+  "http_status": null,
+  "network_codes": [
+    "SELF_SIGNED_CERT_IN_CHAIN"
+  ],
+  "error_kind": "RequestError"
+}
+{
+  "stage": "DIRECT_BALANCE",
+  "ok": false,
+  "http_status": null,
+  "network_codes": [
+    "SELF_SIGNED_CERT_IN_CHAIN"
+  ],
+  "error_kind": "TypeError"
+}
