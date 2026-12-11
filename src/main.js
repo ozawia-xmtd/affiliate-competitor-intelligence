@@ -384,7 +384,8 @@ function showAccessDenied() {
   return true;
 }
 
-if (showAccessDenied()) loadAppData().then(shell).catch(error => {
+//if (showAccessDenied()) 
+loadAppData().then(shell).catch(error => {
   console.error(error);
   document.querySelector('#app').innerHTML = `<main class="load-error"><img src="./xmtd-logo.svg" alt="XMTD"/><h1>Competitor intelligence could not load</h1><p>${esc(error.message)}</p><small>Check that the repository contains the complete <code>data/</code> and <code>src/</code> folders.</small></main>`;
 });
